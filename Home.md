@@ -1,0 +1,1 @@
+Welcome to this Wiki, here you can read how to use this RimWorld mod template. Don't copy, just take for reference examples.
