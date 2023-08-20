@@ -20,3 +20,7 @@ Welcome to this Wiki, here you can read how to use this RimWorld mod template. D
 2. The before last and last button: Depending on if you choose to use discussion page or issue page to solve bugs) would be after 3 --> 4,5 are dynamic buttons to redirect people to my discord server and if they want they can donate on my ko-fi page. These buttons are consistent to all mod readme.md pages.
 3. Check if all buttons have magenta in their button to match all my GitHub readme.md pages.
 4. Dynamic buttons are done with the ```HTML``` syntax. If the HTML syntax doesn't show up, choose markdown instead which is !github]```(https://shields.io/badges/git-hub)``` first part is Alt text in square brackets, second part is the shield.io link between (parenthesis)
+
+They will look like this: 
+![image](https://github.com/Chunnyluny/RimWorldMod/assets/102756485/cc20877a-a7b2-4926-ba5e-4bcaac8d6425)
+
